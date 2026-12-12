@@ -1,0 +1,29 @@
+name = "agente-captacion-web"
+main = "dist/worker.min.js"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[observability]
+enabled = true
+
+# Ejecución autónoma 24/7 (8 veces al día entre 07:00 y 21:00 UTC)
+[triggers]
+crons = ["0 7,9,11,13,15,17,19,21 * * *"]
+
+# Base de datos Cloudflare D1 (Plan Free)
+[[d1_databases]]
+binding = "DB"
+database_name = "agente_captacion_db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+# Cloudflare Workers AI (Plan Free: respaldo gratuito de Gemini)
+[ai]
+binding = "AI"
+
+[vars]
+APP_ENV = "production"
+MIN_SCORE_THRESHOLD = "70"
+MAX_LEADS_PER_RUN = "6"
+PUBLIC_BASE_URL = "https://your-worker.your-subdomain.workers.dev"
+GEMINI_MODELS = "gemini-4-hydrogen,gemini-3.8-flash,gemini-3.6-flash,gemini-3-flash-preview,gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemma-4-31b-it"
+OVERPASS_ENDPOINT = "https://overpass-api.de/api/interpreter"

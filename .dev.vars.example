@@ -1,0 +1,12 @@
+# Copia este archivo a .dev.vars para pruebas locales (nunca lo subas a git)
+# En producción en Cloudflare Workers usa: npx wrangler secret put <NOMBRE>
+
+ADMIN_PASSWORD=cambia-esta-clave-segura
+SESSION_SECRET=genera-un-secreto-aleatorio-de-64-caracteres
+GEMINI_API_KEY=
+TELEGRAM_BOT_TOKEN=
+TELEGRAM_CHAT_ID=
+
+# Opcionales gratuitos (sin tarjeta) para enriquecimiento adicional:
+TAVILY_API_KEY=
+SERPER_API_KEY=
