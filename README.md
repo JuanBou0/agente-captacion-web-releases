@@ -8,7 +8,7 @@ Distribución pública oficial de **AgenteCaptacionWeb 24/7** (`v1.4.0`), lista 
 
 ## Descargar última versión (`v1.4.0`)
 
-- Descarga `agente-captacion-web-v1.4.0-cloudflare-bundle.zip` y `SHA256SUMS.txt` desde la sección [**Releases**](https://github.com/juanmartinbouchard-cloud/agente-captacion-web-releases/releases/latest).
+- Descarga `agente-captacion-web-v1.4.0-cloudflare-bundle.zip` y `SHA256SUMS.txt` desde la sección [**Releases**](https://github.com/JuanBou0/agente-captacion-web-releases/releases/latest).
 - Contenido del paquete:
   - `dist/worker.min.js` — Worker compilado y minificado listo para Cloudflare (`wrangler deploy`).
   - `migrations/*.sql` — Esquema completo y migraciones de Cloudflare D1.
@@ -31,5 +31,5 @@ npx wrangler secret put TELEGRAM_CHAT_ID
 npx wrangler deploy
 ```
 
-- **Portfolio y arquitectura completa:** [https://juanmartinbouchard-cloud.github.io/](https://juanmartinbouchard-cloud.github.io/)
+- **Portfolio y arquitectura completa:** [https://juanbou0.github.io/](https://juanbou0.github.io/)
 - **Historial de versiones:** [CHANGELOG.md](CHANGELOG.md)
